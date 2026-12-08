@@ -1,0 +1,20 @@
+{
+  "extraKnownMarketplaces": {
+    "discourse-graph-skills": {
+      "source": {
+        "source": "github",
+        "repo": "DiscourseGraphs/discourse-graph-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "discourse-graph@discourse-graph-skills": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/dg.py:*)",
+      "Bash(python scripts/dg.py:*)",
+      "Bash(python3 scripts/test_dg.py)"
+    ]
+  }
+}

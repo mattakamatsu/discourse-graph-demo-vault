@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: Open questions
+    filters:
+      and:
+        - nodeTypeId == "node_4SqRl5RIkaUMb9fLOpdhq"
+    order:
+      - file.name
+      - created
+  - type: table
+    name: Issues (next steps)
+    filters:
+      and:
+        - nodeTypeId == "node_2unblKFUVJkOdOnT8MstZ"
+    order:
+      - file.name
+      - created

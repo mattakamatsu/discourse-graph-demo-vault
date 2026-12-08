@@ -1,0 +1,301 @@
+{
+  "nodeTypes": [
+    {
+      "id": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "name": "Question",
+      "format": "QUE - {content}",
+      "color": "#F2C123",
+      "tag": "que-candidate",
+      "template": "Question",
+      "description": "An open question the project is trying to answer. Phrase it as a direct question.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "name": "Hypothesis",
+      "format": "HYP - {content}",
+      "color": "#7DCAB6",
+      "tag": "hyp-candidate",
+      "template": "Hypothesis",
+      "description": "A testable proposed answer to a question. Present tense.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_LwROzkVH_Zck7ZxDgN91E",
+      "name": "Claim",
+      "format": "CLM - {content}",
+      "color": "#2E9E82",
+      "tag": "clm-candidate",
+      "template": "Claim",
+      "description": "An assertion you are prepared to defend, built from evidence. Present tense.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_xQmEzWQFHdHy2swhrugrF",
+      "name": "Evidence",
+      "format": "EVD - {content}",
+      "color": "#E8405E",
+      "tag": "evd-candidate",
+      "template": "Evidence",
+      "keyImage": true,
+      "description": "One observation from a published source, past tense, grounded in a verbatim quote and figure.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_Qbdr-LbBCb_WjPFNTnjTX",
+      "name": "Experiment",
+      "format": "EXP - {content}",
+      "color": "#5B7FA6",
+      "tag": "exp-candidate",
+      "template": "Experiment",
+      "description": "A run or study you did, with the code and parameters to reproduce it.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_i7PzyKw2NfkA8asBfxeey",
+      "name": "Result",
+      "format": "RES - {content}",
+      "color": "#C0364A",
+      "tag": "res-candidate",
+      "template": "Result",
+      "keyImage": true,
+      "description": "One observation from your own experiment, past tense, grounded in a figure or output file.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_-PIYSmr5icSFMACYAUobE",
+      "name": "Source",
+      "format": "@{content}",
+      "color": "#C8D0D4",
+      "tag": "src-candidate",
+      "template": "Source",
+      "description": "A paper, dataset or other external source. Title is @citekey.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "node_2unblKFUVJkOdOnT8MstZ",
+      "name": "Issue",
+      "format": "ISS - {content}",
+      "color": "#E8874A",
+      "tag": "iss-candidate",
+      "template": "Issue",
+      "description": "A next step or request for an experiment.",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "relation_Fvz-iAdQfeqSsmpKkZBN0",
+      "label": "supports",
+      "complement": "is supported by",
+      "color": "green",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "relation_eGQp4gFgaNvQsJd3x8Nj9",
+      "label": "opposes",
+      "complement": "is opposed by",
+      "color": "red",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "relation_G8GMDxjFv_e5ePzoR7uYn",
+      "label": "informs",
+      "complement": "is informed by",
+      "color": "blue",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel_Ge2hTgsP6UFabvpMY45wN",
+      "label": "addresses",
+      "complement": "is addressed by",
+      "color": "black",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "relation_7tALhEEg6nwv9GTGmMOQv",
+      "label": "tests",
+      "complement": "is tested by",
+      "color": "violet",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "relation_AxSMzLciXnZ9HS0tnByV1",
+      "label": "derived from",
+      "complement": "is the source of",
+      "color": "grey",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    }
+  ],
+  "discourseRelations": [
+    {
+      "id": "rel3_zcbRxA66HUF2iEnfHujJ4",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_LwROzkVH_Zck7ZxDgN91E",
+      "relationshipTypeId": "relation_Fvz-iAdQfeqSsmpKkZBN0",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_gJokjuyYZU0FstmO_jVja",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_LwROzkVH_Zck7ZxDgN91E",
+      "relationshipTypeId": "relation_eGQp4gFgaNvQsJd3x8Nj9",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_GZB1QCCnvOg1lKO4T1MZW",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "relationshipTypeId": "relation_Fvz-iAdQfeqSsmpKkZBN0",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_8CxT_TpJrwsB8DPajrIPu",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "relationshipTypeId": "relation_eGQp4gFgaNvQsJd3x8Nj9",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_srz7idnHkApl3UviShL9J",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "relationshipTypeId": "relation_Fvz-iAdQfeqSsmpKkZBN0",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_3lDxGLXY2MnekmXD0GT6H",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "relationshipTypeId": "relation_eGQp4gFgaNvQsJd3x8Nj9",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_pfVdyiqnD2LLwPJG7WdGE",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_LwROzkVH_Zck7ZxDgN91E",
+      "relationshipTypeId": "relation_Fvz-iAdQfeqSsmpKkZBN0",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_PkOpK5Zay1ZOiktQVnERO",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_LwROzkVH_Zck7ZxDgN91E",
+      "relationshipTypeId": "relation_eGQp4gFgaNvQsJd3x8Nj9",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_RMW7WbTyk1DOnA8s5iF4q",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "relationshipTypeId": "relation_G8GMDxjFv_e5ePzoR7uYn",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_HLgoJKaUmEANSEwC3pL6C",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "relationshipTypeId": "relation_G8GMDxjFv_e5ePzoR7uYn",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_I7eRk2gxIwVUoEk92icPM",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_2unblKFUVJkOdOnT8MstZ",
+      "relationshipTypeId": "relation_G8GMDxjFv_e5ePzoR7uYn",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3__Rk3aLif8eP0ls0X9CU0n",
+      "sourceId": "node_LwROzkVH_Zck7ZxDgN91E",
+      "destinationId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "relationshipTypeId": "rel_Ge2hTgsP6UFabvpMY45wN",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_vECnquYrHmDfqXmDbC1FO",
+      "sourceId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "destinationId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "relationshipTypeId": "rel_Ge2hTgsP6UFabvpMY45wN",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_XvLpNc325NYp48zyfz4MZ",
+      "sourceId": "node_Qbdr-LbBCb_WjPFNTnjTX",
+      "destinationId": "node_8eLgGKXiSzIWJvcrGCBFE",
+      "relationshipTypeId": "relation_7tALhEEg6nwv9GTGmMOQv",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_RCvZTtIMHcwWt9xL8O6FY",
+      "sourceId": "node_xQmEzWQFHdHy2swhrugrF",
+      "destinationId": "node_-PIYSmr5icSFMACYAUobE",
+      "relationshipTypeId": "relation_AxSMzLciXnZ9HS0tnByV1",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_CY4eKHYchneoG2JKrkvtR",
+      "sourceId": "node_i7PzyKw2NfkA8asBfxeey",
+      "destinationId": "node_Qbdr-LbBCb_WjPFNTnjTX",
+      "relationshipTypeId": "relation_AxSMzLciXnZ9HS0tnByV1",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_p-bfn8-uf9vpUL3o6PP5j",
+      "sourceId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "destinationId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "relationshipTypeId": "relation_G8GMDxjFv_e5ePzoR7uYn",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    },
+    {
+      "id": "rel3_8BF7y2fDMzaIASlnVNZr3",
+      "sourceId": "node_4SqRl5RIkaUMb9fLOpdhq",
+      "destinationId": "node_-PIYSmr5icSFMACYAUobE",
+      "relationshipTypeId": "relation_AxSMzLciXnZ9HS0tnByV1",
+      "created": 1765238400000,
+      "modified": 1765238400000
+    }
+  ],
+  "showIdsInFrontmatter": true,
+  "nodesFolderPath": "Nodes",
+  "canvasFolderPath": "Canvas",
+  "canvasAttachmentsFolderPath": "Canvas/attachments",
+  "nodeTagHotkey": "\\",
+  "nodeSearchTrigger": "@",
+  "showHelpMenuStatusBarIcon": true,
+  "showDiscourseContextOverlay": true,
+  "syncModeEnabled": false,
+  "spaceNames": {},
+  "webPublishingEnabled": false
+}

@@ -1,0 +1,26 @@
+views:
+  - type: table
+    name: All nodes
+    filters:
+      and:
+        - file.inFolder("Nodes")
+    order:
+      - file.name
+      - drafted_by
+      - reviewed_by
+      - created
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Not reviewed yet
+    filters:
+      and:
+        - file.inFolder("Nodes")
+        - or:
+            - "!reviewed_by"
+            - reviewed_by.isEmpty()
+    order:
+      - file.name
+      - drafted_by
+      - created

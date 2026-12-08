@@ -1,0 +1,24 @@
+views:
+  - type: table
+    name: Evidence
+    filters:
+      and:
+        - nodeTypeId == "node_xQmEzWQFHdHy2swhrugrF"
+    order:
+      - file.name
+      - reviewed_by
+  - type: table
+    name: Results
+    filters:
+      and:
+        - nodeTypeId == "node_i7PzyKw2NfkA8asBfxeey"
+    order:
+      - file.name
+      - reviewed_by
+  - type: cards
+    name: Results as cards
+    filters:
+      and:
+        - nodeTypeId == "node_i7PzyKw2NfkA8asBfxeey"
+    order:
+      - file.name
